@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Toothsy Dento Xperts | Dental Clinic in Thevakkal, Kochi</title>
+<meta name="description" content="Toothsy Dento Xperts – dental clinic in Thevakkal, Kochi. Implants, braces, root canal, teeth whitening and kids dentistry. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0f8b8d; --teal-dk:#0a6466; --mint:#e6f6f4; --ink:#14313a; --muted:#5b7279;
+    --line:#dbe9e8; --bg:#ffffff; --soft:#f6fbfa; --accent:#ffb84d; --wa:#25d366;
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* concept ribbon */
+  .concept{background:var(--ink);color:#cfe3e2;font-size:13px;text-align:center;padding:8px 14px}
+  .concept b{color:#fff}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.3px}
+  .logo svg{width:34px;height:34px}
+  .logo small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:.3px;margin-top:-4px}
+  .links{display:flex;gap:28px;font-weight:600;font-size:15px;color:var(--muted)}
+  .links a:hover{color:var(--teal)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;font-family:inherit}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.28)}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 6px 18px rgba(15,139,141,.28)}
+  .btn-primary:hover{background:var(--teal-dk)}
+  .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .btn svg{width:18px;height:18px}
+
+  /* hero */
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,#d4f1ee 0%,transparent 60%),linear-gradient(180deg,var(--soft),#fff);padding:72px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:600;box-shadow:0 2px 10px rgba(20,49,58,.05)}
+  .pill .g{width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center;border:1px solid var(--line);font-weight:800;font-size:12px;color:#4285f4}
+  .stars{color:#f5a623;letter-spacing:1px}
+  h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-1.5px;font-weight:800;margin:20px 0 18px}
+  h1 span{color:var(--teal)}
+  .lead{font-size:18px;color:var(--muted);max-width:520px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .facts{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+  .facts div{font-size:14px;color:var(--muted)}
+  .facts b{display:block;font-size:20px;color:var(--ink)}
+
+  .hero-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 30px 60px -20px rgba(15,139,141,.25);position:relative}
+  .hero-art{background:linear-gradient(160deg,#e3f7f5,#c9ece8);border-radius:20px;height:240px;display:grid;place-items:center;overflow:hidden}
+  .hero-art svg{width:180px;height:180px}
+  .open-now{position:absolute;top:-14px;right:22px;background:var(--accent);color:#3a2600;font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px;box-shadow:0 6px 16px rgba(255,184,77,.4)}
+  .hc-row{display:flex;justify-content:space-between;align-items:center;margin-top:20px;gap:12px}
+  .hc-row h3{font-size:17px}
+  .hc-row p{font-size:13.5px;color:var(--muted)}
+
+  /* sections */
+  section{padding:84px 0}
+  .eyebrow{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}
+  h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-1px;line-height:1.15;margin:10px 0 14px;font-weight:800}
+  .sub{color:var(--muted);max-width:580px;font-size:17px}
+  .center{text-align:center}.center .sub{margin:0 auto}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:border-color .2s,box-shadow .2s,transform .2s}
+  .svc:hover{border-color:#a9dcd8;box-shadow:0 16px 34px -18px rgba(15,139,141,.35);transform:translateY(-3px)}
+  .svc .ic{width:46px;height:46px;border-radius:14px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+  .svc .ic svg{width:24px;height:24px;stroke:var(--teal)}
+  .svc h3{font-size:17px;margin-bottom:6px}
+  .svc p{font-size:14px;color:var(--muted)}
+
+  .why{background:var(--soft)}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .checks{list-style:none;margin-top:26px;display:grid;gap:16px}
+  .checks li{display:flex;gap:14px;align-items:flex-start}
+  .checks .tick{flex:none;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+  .checks b{display:block}
+  .checks span{color:var(--muted);font-size:15px}
+  .doc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;gap:20px;align-items:center}
+  .avatar{flex:none;width:96px;height:96px;border-radius:50%;background:linear-gradient(140deg,#bfe8e4,#86cfc9);display:grid;place-items:center;color:#fff;font-size:34px;font-weight:800}
+  .doc h3{font-size:20px}.doc p{color:var(--muted);font-size:14.5px}
+  .tag{display:inline-block;background:var(--mint);color:var(--teal-dk);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px;margin-top:8px}
+  .placeholder{outline:2px dashed #f0b44c;outline-offset:3px;border-radius:6px}
+
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+  .rv{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+  .rv p{font-size:16px;margin:10px 0 16px}
+  .rv small{color:var(--muted);font-weight:600}
+  .rating-big{display:inline-flex;align-items:center;gap:14px;margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 18px}
+  .rating-big b{font-size:30px}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;margin-top:40px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td{padding:9px 0;border-bottom:1px solid var(--line)}
+  td:last-child{text-align:right;font-weight:600}
+  tr.today td{color:var(--teal);font-weight:700}
+  .addr{margin-top:22px;display:grid;gap:12px;font-size:15px}
+  .addr div{display:flex;gap:10px}
+  .addr svg{flex:none;width:20px;height:20px;stroke:var(--teal);margin-top:2px}
+  .map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+  .book{background:linear-gradient(135deg,var(--teal),#0b6f78);color:#fff;border-radius:30px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .book h2{color:#fff}.book .sub{color:#d3eeec}
+  form{display:grid;gap:12px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:13px 15px;border-radius:12px;border:0;background:#fff;color:var(--ink)}
+  textarea{resize:vertical;min-height:70px}
+  form .btn{justify-content:center;width:100%;padding:15px}
+
+  footer{padding:40px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:84px}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+
+  .float-wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(37,211,102,.45);z-index:30}
+  .float-wa svg{width:30px;height:30px}
+
+  @media (max-width:900px){
+    .links{display:none}
+    .hero-grid,.why-grid,.visit-grid,.book{grid-template-columns:1fr}
+    .services{grid-template-columns:repeat(2,1fr)}
+    .reviews{grid-template-columns:1fr}
+    .book{padding:32px 24px}
+    section{padding:64px 0}
+    .nav .btn span{display:none}
+  }
+  @media (max-width:520px){
+    .services{grid-template-columns:1fr}
+    .row2{grid-template-columns:1fr}
+    .hero{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept">✦ <b>Website concept</b> prepared for Toothsy Dento Xperts by <a href="https://akshajvnair-dev.vercel.app" target="_blank" rel="noopener" style="color:inherit"><b>Akshaj V Nair</b></a>. This is a sample, not the clinic's official site. Content marked with a dashed outline is a placeholder.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#0f8b8d"/><path d="M13 12c-3 0-5 2.6-5 6 0 3 1.4 4.6 2.2 7.6.7 2.6 1.3 5.4 3.1 5.4 1.6 0 2-2.4 2.7-4.8.4-1.4.9-2.2 4-2.2s3.6.8 4 2.2c.7 2.4 1.1 4.8 2.7 4.8 1.8 0 2.4-2.8 3.1-5.4.8-3 2.2-4.6 2.2-7.6 0-3.4-2-6-5-6-2.4 0-3.6 1.4-7 1.4S15.4 12 13 12z" fill="#fff"/></svg>
+      <div>Toothsy<small>DENTO XPERTS · KOCHI</small></div>
+    </a>
+    <nav class="links">
+      <a href="#services">Treatments</a>
+      <a href="#why">Why us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Timings</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/919037070075?text=Hi%20Toothsy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+      <span>Book on WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="g">G</span><span class="stars">★★★★★</span> 4.9 on Google · 30 reviews</span>
+      <h1>Gentle dental care<br>in <span>Thevakkal, Kochi</span></h1>
+      <p class="lead">Implants, braces, root canals and teeth whitening in a clean, modern clinic, with a doctor who takes time to explain every step.</p>
+      <div class="cta">
+        <a class="btn btn-wa" href="https://wa.me/919037070075?text=Hi%20Toothsy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+919037070075">Call 090370 70075</a>
+      </div>
+      <div class="facts">
+        <div><b>7 days</b>open every week</div>
+        <div><b>Sundays</b>9 AM – 2 PM</div>
+        <div><b>Opp. Best Bakery</b>Thevakkal junction</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <span class="open-now" id="openBadge">Open today</span>
+      <div class="hero-art">
+        <svg viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="86" fill="#fff" opacity=".55"/>
+          <path d="M66 52c-14 0-24 12-24 28 0 14 6.5 21.5 10.5 35.5 3.3 12 6 25.5 14.5 25.5 7.5 0 9.5-11 12.5-22.5 2-6.5 4.2-10.5 20.5-10.5s18.5 4 20.5 10.5c3 11.5 5 22.5 12.5 22.5 8.5 0 11.2-13.5 14.5-25.5 4-14 10.5-21.5 10.5-35.5 0-16-10-28-24-28-11.5 0-17 6.5-34 6.5S77.5 52 66 52z" fill="#fff" stroke="#0f8b8d" stroke-width="4"/>
+          <path d="M70 72c4-6 10-8 16-7" stroke="#86cfc9" stroke-width="5" stroke-linecap="round"/>
+          <path d="M150 40l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#ffb84d"/>
+          <path d="M42 150l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#0f8b8d"/>
+        </svg>
+      </div>
+      <div class="hc-row">
+        <div><h3>Same-week appointments</h3><p>Message us your preferred time and we'll confirm on WhatsApp.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Treatments</div>
+      <h2>Everything your smile needs, under one roof</h2>
+      <p class="sub">From a routine cleaning to a full implant, for kids, adults and seniors.</p>
+    </div>
+    <div class="services">
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 3v8M8 7h8M9 11h6l-1 10h-4z"/></svg></div><h3>Dental Implants</h3><p>Permanent, natural-looking replacement for missing teeth.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M6 9v6M10 9v6M14 9v6M18 9v6"/></svg></div><h3>Braces &amp; Aligners</h3><p>Straighten teeth with metal, ceramic or clear aligners.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M8 3c-2.5 0-4 2-4 4.5 0 4 2 6 3 13M16 3c2.5 0 4 2 4 4.5 0 4-2 6-3 13M12 8v12"/></svg></div><h3>Root Canal</h3><p>Painless single-sitting RCT to save an infected tooth.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 15l1 2.5 2.5 1-2.5 1L19 22l-1-2.5-2.5-1 2.5-1z"/></svg></div><h3>Teeth Whitening</h3><p>A visibly brighter smile in a single visit.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg></div><h3>Kids Dentistry</h3><p>Friendly, patient care for your child's first visits.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 20l8-16 8 16M8 13h8"/></svg></div><h3>Cleaning &amp; Scaling</h3><p>Remove plaque and stains, and keep gums healthy.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M5 10h14l-2 10H7zM8 10V6a4 4 0 0 1 8 0v4"/></svg></div><h3>Crowns &amp; Bridges</h3><p>Restore broken or weak teeth with strong caps.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M9 5h6M5 12h14M7 12l1 9h8l1-9"/></svg></div><h3>Extractions</h3><p>Safe, gentle removal, including wisdom teeth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap why-grid">
+    <div>
+      <div class="eyebrow">Why patients choose us</div>
+      <h2>Modern clinic. Friendly doctor. Honest advice.</h2>
+      <ul class="checks">
+        <li><span class="tick">✓</span><div><b>Advanced, hygienic setup</b><span>Sterilised instruments and modern equipment for every procedure.</span></div></li>
+        <li><span class="tick">✓</span><div><b>Treatment explained clearly</b><span>You'll know the options, the cost and the timeline before we begin.</span></div></li>
+        <li><span class="tick">✓</span><div><b>Open 7 days</b><span>Including Sunday mornings, for people who work on weekdays.</span></div></li>
+        <li><span class="tick">✓</span><div><b>Easy to find</b><span>First floor, Killithattil Arcade, opposite Best Bakery.</span></div></li>
+      </ul>
+    </div>
+    <div class="doc">
+      <div class="avatar">Dr</div>
+      <div>
+        <h3 class="placeholder">Dr. {Doctor's name}</h3>
+        <p class="placeholder">BDS, MDS · {Speciality}</p>
+        <p style="margin-top:8px">“Our goal is simple: treatment that's comfortable, explained clearly and built to last.”</p>
+        <span class="tag">Lead dentist</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Reviews</div>
+      <h2>What patients say on Google</h2>
+      <div class="rating-big"><b>4.9</b><div><span class="stars">★★★★★</span><br><small style="color:var(--muted)">based on 30 Google reviews</small></div></div>
+    </div>
+    <div class="reviews">
+      <div class="rv"><span class="stars">★★★★★</span><p>“Good service, doctor is very friendly and knowledgeable.”</p><small>Google review</small></div>
+      <div class="rv"><span class="stars">★★★★★</span><p>“I had a pleasant experience and recommend this place to my family and friends.”</p><small>Google review</small></div>
+      <div class="rv"><span class="stars">★★★★★</span><p>“The clinic is clean, and their teeth whitening treatment gave amazing results!”</p><small>Google review</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow">Visit us</div>
+    <h2>Timings &amp; location</h2>
+    <div class="visit-grid">
+      <div class="card">
+        <table id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:30 AM – 7:00 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>9:00 AM – 2:00 PM</td></tr>
+        </table>
+        <div class="addr">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>1st Floor, Killithattil Arcade, Thevakkal Junction,<br>Opposite Best Bakery, Kochi, Kerala 682021</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+919037070075"><b>090370 70075</b></a></div>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Toothsy Dento Xperts"
+          src="https://maps.google.com/maps?q=Toothsy%20Dento%20Xperts%2C%20Thevakkal%2C%20Kochi&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px;padding-bottom:0">
+  <div class="wrap">
+    <div class="book">
+      <div>
+        <div class="eyebrow" style="color:#bff0ea">Book an appointment</div>
+        <h2>Pick a time. We'll confirm on WhatsApp.</h2>
+        <p class="sub">No apps, no logins. Fill in this form and it opens WhatsApp with your request ready to send.</p>
+      </div>
+      <form id="bookForm">
+        <div class="row2">
+          <input id="fName" placeholder="Your name" required>
+          <input id="fPhone" placeholder="Phone number" inputmode="tel">
+        </div>
+        <div class="row2">
+          <select id="fTreat">
+            <option>General check-up</option><option>Tooth pain</option><option>Cleaning &amp; scaling</option>
+            <option>Root canal</option><option>Braces / aligners</option><option>Dental implant</option>
+            <option>Teeth whitening</option><option>Kids dentistry</option>
+          </select>
+          <input id="fDate" type="date">
+        </div>
+        <textarea id="fNote" placeholder="Anything we should know? (optional)"></textarea>
+        <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="color:var(--ink)">Toothsy Dento Xperts</b> · Dental clinic, Thevakkal, Kochi</div>
+    <div>Website concept by <a href="https://akshajvnair-dev.vercel.app" target="_blank" rel="noopener"><b>Akshaj V Nair</b></a> · <a href="https://wa.me/919496202179" target="_blank" rel="noopener">+91 94962 02179</a></div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/919037070075?text=Hi%20Toothsy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+
+<script>
+  // Highlight today's hours + live open/closed badge
+  (function(){
+    const now=new Date(), d=now.getDay(), m=now.getHours()*60+now.getMinutes();
+    const row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+    const [o,c]= d===0 ? [540,840] : [570,1140];
+    const b=document.getElementById('openBadge');
+    if(m>=o && m<c){ b.textContent='● Open now'; }
+    else { b.textContent = m<o ? 'Opens today '+(d===0?'9 AM':'9:30 AM') : 'Closed · opens tomorrow'; b.style.background='#e6f6f4'; b.style.color='#0a6466'; b.style.boxShadow='none'; }
+  })();
+  // Booking form -> WhatsApp
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    const msg='Hi Toothsy, I would like to book an appointment.%0A'+
+      'Name: '+encodeURIComponent(v('fName'))+'%0A'+
+      (v('fPhone')?'Phone: '+encodeURIComponent(v('fPhone'))+'%0A':'')+
+      'Treatment: '+encodeURIComponent(v('fTreat'))+'%0A'+
+      (v('fDate')?'Preferred date: '+encodeURIComponent(v('fDate'))+'%0A':'')+
+      (v('fNote')?'Note: '+encodeURIComponent(v('fNote')):'');
+    window.open('https://wa.me/919037070075?text='+msg,'_blank');
+  });
+</script>
+</body>
+</html>
