@@ -71,6 +71,33 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:13px
 textarea{resize:vertical;min-height:70px}form .btn{justify-content:center;width:100%;padding:15px}
 footer{padding:40px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:84px}.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .float-wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(37,211,102,.45);z-index:30}.float-wa svg{width:30px;height:30px}
+
+.tbl{background:linear-gradient(180deg,#fff,var(--soft))}
+.tbl-grid{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:center}
+.steps{list-style:none;margin-top:26px;display:grid;gap:18px;counter-reset:s}
+.steps li{display:flex;gap:14px}.steps li::before{counter-increment:s;content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800}
+.steps b{display:block}.steps span{color:var(--muted);font-size:15px}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.perks span{background:var(--tint);color:var(--c-dk);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+.phone{background:#14181b;border-radius:40px;padding:12px;box-shadow:0 40px 70px -30px rgba(20,49,58,.5)}
+.screen{background:#fff;border-radius:30px;overflow:hidden;height:600px;display:flex;flex-direction:column}
+.scr-top{background:var(--c);color:#fff;padding:18px 18px 14px}.scr-top small{opacity:.8;font-size:12px;display:block}.scr-top b{font-size:17px}
+.tabs{display:flex;gap:6px;padding:10px 12px;overflow-x:auto;border-bottom:1px solid var(--line)}
+.tabs button{border:0;background:var(--soft);font-family:inherit;font-weight:700;font-size:12.5px;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;color:var(--muted)}
+.tabs button.on{background:var(--c);color:#fff}
+.items{flex:1;overflow-y:auto;padding:6px 14px}
+.it{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);gap:10px}
+.it b{font-size:14.5px;display:block}.it small{color:var(--muted);font-size:13px}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:28px;height:28px;border-radius:9px;border:1.5px solid var(--c);background:#fff;color:var(--c);font-weight:800;cursor:pointer;font-size:15px;line-height:1}
+.qty span{min-width:14px;text-align:center;font-weight:700;font-size:14px}
+.cart{border-top:1px solid var(--line);padding:12px 14px;display:grid;gap:8px}
+.cart .tot{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.cart button{border:0;border-radius:12px;padding:12px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer}
+.b-order{background:var(--c);color:#fff}.b-pay{background:#1a1f71;color:#fff}.cart button:disabled{opacity:.45;cursor:not-allowed}
+.modal{position:fixed;inset:0;background:rgba(10,20,24,.55);display:none;place-items:center;z-index:50;padding:20px}
+.modal.on{display:grid}.modal .box{background:#fff;border-radius:22px;padding:28px;max-width:380px;text-align:center}
+.modal h3{font-size:20px;margin:8px 0}.modal p{color:var(--muted);font-size:14.5px}.modal button{margin-top:18px}
+@media (max-width:900px){.tbl-grid{grid-template-columns:1fr}.phone{max-width:380px;margin:0 auto}}
+
 @media (max-width:900px){.links{display:none}.hero-grid,.why-grid,.visit-grid,.book{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}.book{padding:32px 24px}section{padding:64px 0}.nav .btn span{display:none}}
 @media (max-width:520px){.services,.row2{grid-template-columns:1fr}.hero{padding:48px 0}.logo{font-size:16px}}
 </style>
@@ -80,7 +107,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;border-top:1px solid var
 <div class="concept">✦ <b>Website concept</b> prepared for Urban Forest by <a href="https://akshajvnair-dev.vercel.app" target="_blank" rel="noopener" style="color:inherit"><b>Akshaj V Nair</b></a>. This is a sample, not the official site. Content with a dashed outline is a placeholder.</div>
 <header><div class="wrap nav">
   <a href="#" class="logo"><span class="mk">UF</span><div>Urban Forest<small>Garden Cafe · Kochi</small></div></a>
-  <nav class="links"><a href="#services">Menu</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#visit">Timings</a></nav>
+  <nav class="links"><a href="#services">Menu</a><a href="#table">Table ordering</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#visit">Timings</a></nav>
   <a class="btn btn-wa" href="https://wa.me/918714599228?text=Hi%20Urban%20Forest%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>Order on WhatsApp</span></a>
 </div></header>
 
@@ -109,6 +136,43 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;border-top:1px solid var
 <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a2 2 0 0 1 0 4h-2M8 3v2M12 3v2"/></svg></div><h3>Coffee &amp; Tea</h3><p>Hot or iced, any time of night.</p></div>
 <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zM5 19l8-8"/></svg></div><h3>Veg Options</h3><p>Plenty for vegetarians too.</p></div></div>
 </div></section>
+
+<section id="table" class="tbl"><div class="wrap tbl-grid">
+  <div><div class="eyebrow">Scan · Order · Pay</div><h2>Table QR menu with UPI billing</h2>
+    <p class="sub">Customers scan the QR on their table, order from their phone and pay the bill by UPI. Plus direct takeaway orders with no Swiggy commission. (Sample items and prices.)</p>
+    <ul class="steps">
+      <li><div><b>Scan the QR on the table</b><span>The menu opens instantly in the phone's browser, with the table number already filled in.</span></div></li>
+      <li><div><b>Order from the phone</b><span>The order reaches the counter on WhatsApp with the table number and items.</span></div></li>
+      <li><div><b>Pay the bill by UPI</b><span>One tap opens GPay, PhonePe or Paytm with the amount filled in. No waiting for the bill.</span></div></li>
+    </ul>
+    <div class="perks"><span>No printed menus</span><span>Change prices anytime</span><span>Fewer waiter trips</span><span>Faster table turnover</span></div>
+  </div>
+  <div class="phone"><div class="screen">
+    <div class="scr-top"><small>Urban Forest · Table 4</small><b>Menu</b></div>
+    <div class="tabs" id="tabs"><button data-i="0" class=on>Starters</button><button data-i="1">Mains</button><button data-i="2">Shakes</button><button data-i="3">Coffee</button></div>
+    <div class="items" id="items"></div>
+    <div class="cart"><div class="tot"><span id="cnt">No items yet</span><span id="tot">₹0</span></div>
+      <button class="b-order" id="order" disabled>Send order to counter</button>
+      <button class="b-pay" id="pay" disabled>Pay bill with UPI</button></div>
+  </div></div>
+</div></section>
+<div class="modal" id="mdl"><div class="box"><div style="font-size:34px">💳</div><h3>UPI payment (demo)</h3>
+  <p id="mtxt"></p><button class="btn btn-ghost" id="mclose">Close</button></div></div>
+<script>
+(function(){const M=[["Starters", [["Urban Special Loaded Fries", 229], ["Morocco Chicken Wings", 259], ["Peri Peri Fries", 149]]], ["Mains", [["Peri Peri Chicken Steak", 349], ["Creamy Chicken Spaghetti", 299], ["Chicken Schnitzel", 319], ["Classic Chicken Burger", 219]]], ["Shakes", [["Peanut Butter Banana", 189], ["Nutella Shake", 199], ["Salted Caramel", 189]]], ["Coffee", [["Iced Americano", 129], ["Cappuccino", 119], ["Cold Coffee", 149]]]];let cur=0;const q={};
+const fmt=n=>'₹'+n.toLocaleString('en-IN');
+function draw(){document.getElementById('items').innerHTML=M[cur][1].map(([n,p],j)=>{const k=cur+'-'+j;return '<div class="it"><div><b>'+n+'</b><small>'+fmt(p)+'</small></div><div class="qty"><button data-k="'+k+'" data-d="-1">−</button><span>'+(q[k]||0)+'</span><button data-k="'+k+'" data-d="1">+</button></div></div>'}).join('');sum()}
+function sum(){let c=0,t=0;for(const k in q){const[a,b]=k.split('-');c+=q[k];t+=q[k]*M[a][1][b][1]}
+document.getElementById('cnt').textContent=c?c+' item'+(c>1?'s':''):'No items yet';document.getElementById('tot').textContent=fmt(t);
+document.getElementById('order').disabled=!c;document.getElementById('pay').disabled=!c;return t}
+document.getElementById('tabs').onclick=e=>{const i=e.target.dataset.i;if(i==null)return;cur=+i;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.i==i));draw()};
+document.getElementById('items').onclick=e=>{const k=e.target.dataset.k;if(!k)return;q[k]=Math.max(0,(q[k]||0)+(+e.target.dataset.d));if(!q[k])delete q[k];draw()};
+document.getElementById('order').onclick=()=>{let t='New order: Table 4';for(const k in q){const[a,b]=k.split('-');t+='\n'+q[k]+' x '+M[a][1][b][0]}t+='\nTotal: '+fmt(sum());window.open('https://wa.me/918714599228?text='+encodeURIComponent(t),'_blank')};
+document.getElementById('pay').onclick=()=>{document.getElementById('mtxt').textContent='On the live site, this button opens GPay, PhonePe or Paytm with '+fmt(sum())+' already filled in, paid straight to the café\'s own UPI ID. No commission and no payment gateway fees.';document.getElementById('mdl').classList.add('on')};
+document.getElementById('mclose').onclick=()=>document.getElementById('mdl').classList.remove('on');
+draw()})();
+</script>
+
 
 <section id="why" class="why"><div class="wrap why-grid">
   <div><div class="eyebrow">Why choose us</div><h2>Why Kochi comes back at midnight</h2><ul class="checks"><li><span class="tick">✓</span><div><b>Open till 3 AM</b><span>The late-night spot near Aluva and Kalamassery.</span></div></li>
