@@ -172,7 +172,7 @@ document.getElementById('cnt').textContent=c?c+' item'+(c>1?'s':''):'No items ye
 document.getElementById('order').disabled=!c;document.getElementById('pay').disabled=!c;return t}
 document.getElementById('tabs').onclick=e=>{const i=e.target.dataset.i;if(i==null)return;cur=+i;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.i==i));draw()};
 document.getElementById('items').onclick=e=>{const k=e.target.dataset.k;if(!k)return;q[k]=Math.max(0,(q[k]||0)+(+e.target.dataset.d));if(!q[k])delete q[k];draw()};
-document.getElementById('order').onclick=()=>{let t='New order: Table 4';for(const k in q){const[a,b]=k.split('-');t+='\n'+q[k]+' x '+M[a][1][b][0]}t+='\nTotal: '+fmt(sum());window.open('https://wa.me/917902992200?text='+encodeURIComponent(t),'_blank')};
+document.getElementById('order').onclick=()=>{let t='New order: Table 4';for(const k in q){const[a,b]=k.split('-');t+='\n'+q[k]+' x '+M[a][1][b][0]}t+='\nTotal: '+fmt(sum());location.href='https://wa.me/917902992200?text='+encodeURIComponent(t)};
 document.getElementById('pay').onclick=()=>{document.getElementById('mtxt').textContent='On the live site, this button opens GPay, PhonePe or Paytm with '+fmt(sum())+' already filled in, paid straight to the café\'s own UPI ID. No commission and no payment gateway fees.';document.getElementById('mdl').classList.add('on')};
 document.getElementById('mclose').onclick=()=>document.getElementById('mdl').classList.remove('on');
 draw()})();
@@ -233,6 +233,6 @@ if(open)b.textContent='● Open now';else{const nx=sl.find(([a])=>a>m);b.textCon
 function fmt(x){let h=Math.floor(x/60),mi=x%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+String(mi).padStart(2,'0'):'')+' '+ap}})();
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
 let t="Hi Kavi's Cafe, I'd like to place an order."+'\nName: '+v('n');if(v('ph'))t+='\nPhone: '+v('ph');t+='\nI want to: '+v('s');if(v('d'))t+='\nPreferred date: '+v('d');if(v('m'))t+='\nNote: '+v('m');
-window.open('https://wa.me/917902992200?text='+encodeURIComponent(t),'_blank')});
+location.href='https://wa.me/917902992200?text='+encodeURIComponent(t)});
 </script>
 </body></html>

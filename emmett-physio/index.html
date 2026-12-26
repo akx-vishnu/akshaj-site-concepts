@@ -171,6 +171,6 @@ if(open)b.textContent='● Open now';else{const nx=sl.find(([a])=>a>m);b.textCon
 function fmt(x){let h=Math.floor(x/60),mi=x%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mi?':'+String(mi).padStart(2,'0'):'')+' '+ap}})();
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
 let t="Hi Emmett, I'd like to enquire."+'\nName: '+v('n');if(v('ph'))t+='\nPhone: '+v('ph');t+='\nTreatment: '+v('s');if(v('d'))t+='\nPreferred date: '+v('d');if(v('m'))t+='\nNote: '+v('m');
-window.open('https://wa.me/919207887660?text='+encodeURIComponent(t),'_blank')});
+location.href='https://wa.me/919207887660?text='+encodeURIComponent(t)});
 </script>
 </body></html>
